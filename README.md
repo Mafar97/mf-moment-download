@@ -6,6 +6,10 @@ Aperte **Ctrl+Alt+A**, arraste para escolher a área e o print cai na **Entrada*
 **✨ Organizar** e o Claude cria pastas e subpastas (por exemplo `Carros › Civic Type R`) e dá um
 nome para cada print.
 
+Também grava a tela (**Ctrl+Alt+Shift+A** para começar e parar) e importa suas próprias fotos
+(botão **＋ Importar fotos** ou arrastando para a janela). Tudo cai na Entrada e o Claude separa
+em pastas do mesmo jeito.
+
 ## Baixar
 
 1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `MF-Moment-x.y.z-win.zip`.
@@ -23,4 +27,4 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 
 ## Privacidade
 
-Os prints ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar.
+Os prints, fotos e vídeos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar.

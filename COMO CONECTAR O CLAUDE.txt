@@ -72,3 +72,6 @@ COMO USAR DEPOIS DE CONECTAR
 2. O print vai para a "Entrada" do app.
 3. Clique em "Organizar" e o Claude cria as pastas e dá nome aos prints.
 4. Errou alguma? Arraste o print para a pasta certa.
+5. Para gravar a tela: Ctrl+Alt+Shift+A para começar e de novo para parar.
+6. Para colocar suas fotos: botão "+ Importar fotos" ou arraste as fotos para a janela.
+   Depois clique em "Organizar".
