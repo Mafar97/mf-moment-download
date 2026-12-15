@@ -6,9 +6,8 @@ Aperte **Ctrl+Alt+A**, arraste para escolher a área e o print cai na **Entrada*
 **✨ Organizar** e o Claude cria pastas e subpastas (por exemplo `Carros › Civic Type R`) e dá um
 nome para cada print.
 
-Também grava a tela (**Ctrl+Alt+Shift+A** para começar e parar) e importa suas próprias fotos
-(botão **＋ Importar fotos** ou arrastando para a janela). Tudo cai na Entrada e o Claude separa
-em pastas do mesmo jeito.
+Também importa suas próprias fotos (botão **＋ Importar fotos** ou arrastando para a janela).
+Elas caem na Entrada e o Claude separa em pastas do mesmo jeito.
 
 ## Baixar
 
@@ -27,4 +26,4 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 
 ## Privacidade
 
-Os prints, fotos e vídeos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar.
+Os prints e fotos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar.

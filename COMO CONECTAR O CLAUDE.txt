@@ -72,16 +72,5 @@ COMO USAR DEPOIS DE CONECTAR
 2. O print vai para a "Entrada" do app.
 3. Clique em "Organizar" e o Claude cria as pastas e dá nome aos prints.
 4. Errou alguma? Arraste o print para a pasta certa.
-5. Para gravar a tela: Ctrl+Alt+Shift+A para começar e de novo para parar.
-6. Para colocar suas fotos: botão "+ Importar fotos" ou arraste as fotos para a janela.
+5. Para colocar suas fotos: botão "+ Importar fotos" ou arraste as fotos para a janela.
    Depois clique em "Organizar".
-
-GRAVAÇÃO DE TELA
-----------------
-- O vídeo sai em .webm. Abre no próprio app, no navegador, no VLC e no Media Player do Windows 11.
-- O vídeo saiu preto (sem imagem)?
-  * Notebook com duas placas de vídeo: abra Configurações do Windows > Sistema > Tela > Gráficos,
-    adicione o "MF Moment.exe" e escolha "Economia de energia". Feche o app pela bandeja e abra de novo.
-  * Jogo em "tela cheia" (exclusiva): troque no jogo para "janela sem borda" (borderless).
-- Ficou pesado? Nas Configurações do app use 30 quadros/s. Telas maiores que Full HD já são
-  gravadas em Full HD para ficar leve.
