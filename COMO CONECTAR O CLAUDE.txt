@@ -1,0 +1,74 @@
+MF MOMENT - COMO CONECTAR O CLAUDE
+==================================
+
+O MF Moment usa o Claude para organizar seus prints em pastas.
+Existem 2 jeitos de conectar. Escolha UM.
+
+
+JEITO 1 (RECOMENDADO): CLAUDE CODE COM SUA CONTA CLAUDE
+-------------------------------------------------------
+Usa o seu plano Claude (Pro ou Max). Não precisa de chave nem de cartão.
+
+1. Abra o MF Moment.
+2. Na barra da esquerda, clique no aviso amarelo "Conectar o Claude".
+3. Passo 1 - Instalar:
+   - Clique em "Instalar automaticamente".
+   - Abre uma janela azul (PowerShell). Espere ela dizer que terminou.
+   - Pode fechar essa janela. O app percebe sozinho que instalou.
+   - Se você já tinha o Claude Code, ele aparece marcado direto.
+4. Passo 2 - Fazer login:
+   - Clique em "Fazer login".
+   - Abre uma janela preta e o navegador. Entre na sua conta Claude.
+   - Se aparecer um código no navegador, copie e cole na janela preta.
+   - Quando terminar, volte para o MF Moment. A tela atualiza sozinha.
+5. Passo 3 - Testar:
+   - Clique em "Testar agora".
+   - Se aparecer "Tudo pronto!", acabou. O aviso na esquerda fica verde.
+
+Instalar pelo terminal (se preferir fazer na mão):
+   Abra o PowerShell e cole:
+      irm https://claude.ai/install.ps1 | iex
+   Depois, para entrar na conta:
+      claude auth login
+   Guia oficial: https://code.claude.com/docs/en/setup
+
+
+JEITO 2: CHAVE DE API DA ANTHROPIC (PAGA POR USO)
+-------------------------------------------------
+Para quem não tem plano Claude. Você paga só o que usar (com o modelo
+Haiku, organizar centenas de prints custa centavos).
+
+1. Crie uma conta e uma chave em: https://platform.claude.com/settings/keys
+2. No MF Moment, abra "Configurações" (canto de baixo, na esquerda).
+3. Em "Como o Claude organiza", escolha "Chave de API da Anthropic".
+4. Cole a chave (começa com sk-ant-) e clique em "Salvar chave".
+5. Clique em "Testar". Se disser "Chave funcionando", está pronto.
+
+A chave fica guardada só no seu PC, criptografada pelo Windows.
+Nunca mande sua chave para ninguém.
+
+
+PROBLEMAS COMUNS
+----------------
+- "Claude Code não encontrado", mas eu instalei:
+  No assistente, clique em "Já tenho, escolher o arquivo..." e escolha
+  C:\Users\SEU_USUARIO\.local\bin\claude.exe
+
+- "Falta entrar na conta Claude" mesmo depois do login:
+  Clique em "Verificar de novo". Se continuar, clique em "Testar agora":
+  se o teste passar, está tudo certo.
+
+- O atalho Ctrl+Alt+A não funciona:
+  Outro programa pode estar usando. Troque em Configurações > Atalho.
+
+- O Windows mostrou "O Windows protegeu o computador":
+  Clique em "Mais informações" e depois em "Executar assim mesmo".
+  Isso aparece porque o app ainda não tem assinatura digital.
+
+
+COMO USAR DEPOIS DE CONECTAR
+----------------------------
+1. Aperte Ctrl+Alt+A em qualquer lugar e arraste para escolher a área.
+2. O print vai para a "Entrada" do app.
+3. Clique em "Organizar" e o Claude cria as pastas e dá nome aos prints.
+4. Errou alguma? Arraste o print para a pasta certa.
