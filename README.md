@@ -9,6 +9,8 @@ nome para cada print.
 Também importa suas próprias fotos (botão **＋ Importar fotos** ou arrastando para a janela).
 Elas caem na Entrada e o Claude separa em pastas do mesmo jeito.
 
+Idiomas: Português (Brasil), English, Español, 日本語, Tagalog e 简体中文 (em Configurações).
+
 ## Baixar
 
 1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `MF-Moment-x.y.z-win.zip`.
