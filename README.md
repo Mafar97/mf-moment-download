@@ -9,6 +9,10 @@ nome para cada print.
 Também importa suas próprias fotos (botão **＋ Importar fotos** ou arrastando para a janela).
 Elas caem na Entrada e o Claude separa em pastas do mesmo jeito.
 
+**Captura inteligente** (**Ctrl+Alt+S**): escolha uma área e, sem sair do jogo ou programa, peça
+para o Claude **extrair uma tabela** para Excel/CSV, **traduzir** o texto ou **explicar uma mensagem
+de erro** com os passos para resolver.
+
 Idiomas: Português (Brasil), English, Español, 日本語, Tagalog e 简体中文 (em Configurações).
 
 ## Baixar
@@ -28,4 +32,5 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 
 ## Privacidade
 
-Os prints e fotos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar.
+Os prints e fotos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar
+ou usa uma opção da captura inteligente (só aquela imagem).

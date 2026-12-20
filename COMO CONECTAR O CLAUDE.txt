@@ -1,7 +1,8 @@
 MF MOMENT - COMO CONECTAR O CLAUDE
 ==================================
 
-O MF Moment usa o Claude para organizar seus prints em pastas.
+O MF Moment usa o Claude para organizar seus prints em pastas e para a
+captura inteligente (Ctrl+Alt+S: tabela para Excel, tradução e ajuda com erros).
 Existem 2 jeitos de conectar. Escolha UM.
 
 
