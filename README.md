@@ -13,6 +13,10 @@ Elas caem na Entrada e o Claude separa em pastas do mesmo jeito.
 para o Claude **extrair uma tabela** para Excel/CSV, **traduzir** o texto ou **explicar uma mensagem
 de erro** com os passos para resolver.
 
+**Tradução rápida** (**Ctrl+Alt+T**): arraste sobre qualquer texto na tela (site, PDF, jogo) e a
+tradução aparece por cima, mesmo com japonês e inglês misturados. O idioma de destino é português por
+padrão e dá para trocar nas Configurações.
+
 Idiomas: Português (Brasil), English, Español, 日本語, Tagalog e 简体中文 (em Configurações).
 
 ## Baixar
@@ -33,4 +37,4 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 ## Privacidade
 
 Os prints e fotos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar
-ou usa uma opção da captura inteligente (só aquela imagem).
+ou usa a captura inteligente ou a tradução rápida (só aquela imagem).
