@@ -33,6 +33,7 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 
 - Windows 10 ou 11 (64 bits)
 - Uma conta Claude (Pro ou Max) com o Claude Code, **ou** uma chave de API da Anthropic
+- (Opcional, não testado) Dá para usar GPT ou Gemini no lugar do Claude, com uma chave da OpenAI ou do Google
 
 ## Privacidade
 
