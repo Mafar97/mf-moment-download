@@ -17,6 +17,10 @@ de erro** com os passos para resolver.
 tradução aparece por cima, mesmo com japonês e inglês misturados. O idioma de destino é português por
 padrão e dá para trocar nas Configurações.
 
+**Ler conversa** (**Ctrl+Alt+C**): marque só as mensagens de uma conversa (WhatsApp, LINE, Messenger…).
+O app sobe a conversa sozinho com a roda do mouse e a IA transcreve tudo, na ordem: autor, data, hora e
+texto. Esc termina e lê o que já subiu; Cancelar não lê nada.
+
 Idiomas: Português (Brasil), English, Español, 日本語, Tagalog e 简体中文 (em Configurações).
 
 ## Baixar
@@ -38,4 +42,5 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 ## Privacidade
 
 Os prints e fotos ficam só no seu PC. Eles só são enviados ao Claude quando você clica em Organizar
-ou usa a captura inteligente ou a tradução rápida (só aquela imagem).
+ou usa a captura inteligente, a tradução rápida (só aquela imagem) ou o ler conversa (só as partes da
+conversa; as fotos ficam na memória e não são salvas).
