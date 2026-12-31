@@ -1,4 +1,4 @@
-# Publica uma versão do MF Moment.
+# Publica uma versão do MFR Moment.
 # Quem publica empurra uma branch "release/<versão>" com:
 #   VERSION              ex.: 0.7.0
 #   NOTES.md             texto da release
@@ -26,7 +26,7 @@ jobs:
           set -euo pipefail
           V="$(tr -d '[:space:]' < VERSION)"
           [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "VERSION inválida: $V"; exit 1; }
-          F="MF-Moment-$V-win.zip"
+          F="MFR-Moment-$V-win.zip"
           cat partes/zip.* > "$F"
           echo "$(tr -d '[:space:]' < SHA256)  $F" | sha256sum -c -
           unzip -l "$F" | grep -q "MF Moment.exe"
@@ -43,7 +43,7 @@ jobs:
             gh release upload "v$V" "${{ steps.zip.outputs.file }}" --clobber
           else
             gh release create "v$V" "${{ steps.zip.outputs.file }}" \
-              --title "MF Moment $V" --notes-file NOTES.md --target main --latest
+              --title "MFR Moment $V" --notes-file NOTES.md --target main --latest
           fi
 
       - name: Apagar a branch temporária

@@ -1,4 +1,7 @@
-# MF Moment
+# MFR Moment
+
+> O MF Moment agora se chama **MFR Moment**. Quem já tem o app pode atualizar pelo botão ⟳ Atualizações:
+> prints, pastas e configurações continuam onde estavam.
 
 Captura de tela para Windows que organiza seus prints em pastas usando o Claude.
 
@@ -25,8 +28,8 @@ Idiomas: Português (Brasil), English, Español, 日本語, Tagalog e 简体中�
 
 ## Baixar
 
-1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `MF-Moment-x.y.z-win.zip`.
-2. Extraia o zip numa pasta (por exemplo `Documentos\MF Moment`).
+1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `MFR-Moment-x.y.z-win.zip`.
+2. Extraia o zip numa pasta (por exemplo `Documentos\MFR Moment`).
 3. Abra `MF Moment.exe`.
 4. Siga o arquivo **COMO CONECTAR O CLAUDE.txt** que vem junto no zip.
 
